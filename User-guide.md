@@ -13,7 +13,7 @@
 
 ### License validation URL format
 - (output format: text/html)
-- /licmgr/COMPANY_NAME/SITE_KEY/USER_KEY
+- **/licmgr/**_COMPANY_NAME/SITE_KEY/USER_KEY_
 
 ### Super Admin
 - login as 'chromworks' in TEST server
