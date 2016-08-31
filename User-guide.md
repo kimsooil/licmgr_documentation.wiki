@@ -1,3 +1,5 @@
+License management system
+
 # How to install 
 -- see [installation](https://github.com/kimsooil/licmgr_documentation/blob/master/Installation.md)
 
