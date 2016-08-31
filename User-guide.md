@@ -1,9 +1,9 @@
-License management system
+#License management system
 
-# How to install 
+### How to install 
 -- see [installation](https://github.com/kimsooil/licmgr_documentation/blob/master/Installation.md)
 
-# Admin-only API
+### Admin-only API
 - Output formats are XML. It can be JSON or Text)
 - /sitemgrs : showing all site managers
 - /sitemgr/A_COMPANY: showing all accounts with company name=A_COMPANY
@@ -11,11 +11,11 @@ License management system
 - /cwslink/COMPANY/USERNAME: all info of username=USERNAME & company=COMPANY
 - /lic_urls: available/valid license checking urls only if both site_key and user_key exist (format: text)
 
-# License validation URL format
+### License validation URL format
 - (output format: text/html)
 - /licmgr/COMPANY_NAME/SITE_KEY/USER_KEY
 
-# Super Admin
+### Super Admin
 - login as 'chromworks' in TEST server
 ![login](https://github.com/kimsooil/licmgr_documentation/blob/master/Picture1.png)
 - Create Site: Also, site users will be created as many as # of seats
@@ -28,13 +28,13 @@ License management system
 - Edit site
 ![edit site](https://github.com/kimsooil/licmgr_documentation/blob/master/Picture4.png)
 
-# Site Manager
+### Site Manager
 - List site users
 ![List site users](https://github.com/kimsooil/licmgr_documentation/blob/master/Picture5.png)
 - Edit site user info (Entering user key)
 ![Edit user](https://github.com/kimsooil/licmgr_documentation/blob/master/Picture6.png)
 
-# Site user
+### Site user
 - Site users just need to provide user key which is unique identifier of the PC they use
 - Site manager can edit it or Super Admin can do for them when they let us know what identifiers are
 - Program for retrieving id will be provided
