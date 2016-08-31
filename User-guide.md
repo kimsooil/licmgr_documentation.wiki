@@ -5,11 +5,11 @@
 
 ### Admin-only API
 - Output formats are XML. It can be JSON or Text if needed
-- /sitemgrs : showing all site managers
-- /sitemgr/A_COMPANY: showing all accounts with company name=A_COMPANY
-- /api: showing all users
-- /cwslink/COMPANY/USERNAME: all info of username=USERNAME & company=COMPANY
-- /lic_urls: available/valid license checking urls only if both site_key and user_key exist (format: text)
+- **/sitemgrs** : showing all site managers
+- **/sitemgr/**_A_COMPANY_: showing all accounts with company name=A_COMPANY
+- **/api**: showing all users
+- **/cwslink/**_COMPANY/USERNAME_: all info of username=USERNAME & company=COMPANY
+- **/lic_urls**: Show all available/valid license checking urls only if both site_key and user_key exist (format: text).
 
 ### License validation URL format
 - (output format: text/html)
