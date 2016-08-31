@@ -4,7 +4,7 @@
 -- see [installation guide](https://github.com/kimsooil/licmgr_documentation/blob/master/Installation.md)
 
 ### Admin-only API
-- Output formats are XML. It can be JSON or Text if needed
+- For now, output formats are XML. It can be JSON or Text if needed
 - **/sitemgrs** : showing all site managers
 - **/sitemgr/**_A_COMPANY_: showing all accounts with company name=A_COMPANY
 - **/api**: showing all users
